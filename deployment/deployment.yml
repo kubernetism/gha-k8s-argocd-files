@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: gha-njs-project
-        image: safdaralishah/gha-njs-p/:latest
+        image: safdaralishah/gha-njs-p:latest
         ports:
           - containerPort: 3000
         resources:
