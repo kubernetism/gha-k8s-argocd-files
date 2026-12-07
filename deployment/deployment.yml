@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: gha-njs-project
-  namespace: argocd
+  namespace: gha-njs-staging
   labels:
     app: gha-njs-project
 spec:
